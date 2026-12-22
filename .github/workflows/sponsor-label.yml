@@ -13,6 +13,7 @@ concurrency:
 
 jobs:
   label:
+    if: github.repository == 'Donkie/Spoolman'
     runs-on: ubuntu-latest
     steps:
       - name: Label the issue if its author is a sponsor

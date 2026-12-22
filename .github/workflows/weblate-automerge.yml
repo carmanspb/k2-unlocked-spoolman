@@ -26,6 +26,7 @@ permissions:
 
 jobs:
   auto-merge:
+    if: github.repository == 'Donkie/Spoolman'
     runs-on: ubuntu-latest
     # Only ever act on Weblate's own translation-sync PRs. Human PRs are never touched.
     # Scheduled runs use the default-branch workflow. This job never checks out or executes

@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   sponsorkit:
+    if: github.repository == 'Donkie/Spoolman'
     runs-on: ubuntu-latest
     steps:
       # Checks out with the PAT rather than the default GITHUB_TOKEN: the commit

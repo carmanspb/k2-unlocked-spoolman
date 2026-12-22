@@ -20,6 +20,7 @@ permissions:
 
 jobs:
   issue-manager:
+    if: github.repository == 'Donkie/Spoolman'
     runs-on: ubuntu-latest
     steps:
       - uses: tiangolo/issue-manager@0.8.1
